@@ -1,0 +1,2 @@
+Fix the first minor issue.
+Bug fixed to improve the speed of the game.
