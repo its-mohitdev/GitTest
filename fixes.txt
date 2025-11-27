@@ -1,2 +1,4 @@
-Fix the first minor issue.
-Bug fixed to improve the speed of the game.
+
+Fix the first minor issue 
+New update.
+
